@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Medan Tembak</string>
+    <string name="title_activity_main">Medan Tembak</string>
+    <string name="package_name">com.medantembak.shooter</string>
+    <string name="custom_url_scheme">com.medantembak.shooter</string>
+</resources>

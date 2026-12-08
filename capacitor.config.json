@@ -1,0 +1,13 @@
+{
+  "appId": "com.medantembak.shooter",
+  "appName": "Medan Tembak",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0F1714",
+    "allowMixedContent": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

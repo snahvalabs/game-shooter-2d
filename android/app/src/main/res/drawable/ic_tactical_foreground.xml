@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer tactical octagon frame -->
+    <path
+        android:pathData="M38,20 L70,20 L88,38 L88,70 L70,88 L38,88 L20,70 L20,38 Z"
+        android:strokeWidth="3.2"
+        android:strokeColor="#22C55E"
+        android:fillColor="#16221D"/>
+    <!-- Crosshair outer ring -->
+    <path
+        android:pathData="M54,32 A22,22 0 1,0 53.99,32 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#F59E0B"
+        android:fillColor="#00000000"/>
+    <!-- Cardinal reticle ticks -->
+    <path
+        android:pathData="M54,24 L54,37 M54,71 L54,84 M24,54 L37,54 M71,54 L84,54"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeColor="#F59E0B"/>
+    <!-- Center tactical pip -->
+    <path
+        android:pathData="M54,50 A4,4 0 1,0 53.99,50 Z"
+        android:fillColor="#EF4444"/>
+</vector>

@@ -1,4 +1,4 @@
-export type GameState = 'TITLE_MENU' | 'PLAYING' | 'PAUSED' | 'GAME_OVER';
+export type GameState = 'TITLE_SCREEN' | 'MAIN_MENU' | 'PLAYING' | 'PAUSED' | 'GAME_OVER';
 
 export type Difficulty = 'casual' | 'normal' | 'extreme';
 
@@ -65,6 +65,8 @@ export interface HudSnapshot {
   dashReadyRatio: number;
   overdriveSeconds: number;
   accuracyPct: number;
+  isAiming: boolean;
+  adsProgress: number;
   waveAnnouncement: string | null;
 }
 
@@ -179,4 +181,21 @@ export interface FloatingText {
 export interface HighScoreRecord {
   highScore: number;
   bestWave: number;
+}
+
+export type TouchControlsMode = 'auto' | 'on' | 'off';
+export type GraphicsQuality = 'high' | 'balanced';
+
+export interface GameSettings {
+  muted: boolean;
+  sensitivity: number;
+  defaultCamera: 'fps' | 'tps';
+  touchControls: TouchControlsMode;
+  graphicsQuality: GraphicsQuality;
+}
+
+export interface CostumeProgress {
+  coins: number;
+  unlockedIds: string[];
+  equippedId: string;
 }

@@ -1,6 +1,6 @@
 {
   "name": "Medan Tembak",
-  "description": "Game shooter 2D aksi cepat di arena lapangan taktis dengan pilihan lima senjata berbeda.",
+  "description": "Game shooter 3D aksi cepat di arena lapangan taktis dengan pilihan lima senjata berbeda.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
